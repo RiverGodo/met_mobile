@@ -1,0 +1,1 @@
+export default '//api.9mededu.com/met2'

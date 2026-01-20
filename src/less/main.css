@@ -1,0 +1,9 @@
+.mobileSelect *{
+    touch-action: none !important;
+}
+.mint-msgbox-btns{
+    height: auto !important;
+}
+.mint-msgbox-cancel, .mint-msgbox-confirm{
+    height: 40px !important;
+}

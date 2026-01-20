@@ -1,0 +1,26 @@
+@selectors-size2: 0.16, 0.14;
+each(range(2), {
+.grey-regular@{value} {
+  font-family: PingFangSC-Regular;
+  color: #212121;
+  font-size: extract(@selectors-size2, @value) * 1rem;
+}
+});
+@selectors-size3: 0.16;
+each(range(1), {
+.grey-medium@{value} {
+  font-family: PingFangSC-Medium;
+  color: #212121;
+  font-size: extract(@selectors-size3, @value) * 1rem;
+}
+});
+
+
+@selectors-size4: 0.16;
+each(range(1), {
+.agrey-regular@{value} {
+  font-family: PingFangSC-Regular;
+  color: #2187FF;
+  font-size: extract(@selectors-size4, @value) * 1rem;
+}
+});

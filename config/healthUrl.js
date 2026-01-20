@@ -1,0 +1,1 @@
+export default 'https://m2.alliancebrh.com/'
